@@ -36,7 +36,7 @@ Results after the fix (mean test accuracy over 10 seeds, about 3,500 test record
 
 | model | before the fix | after the fix |
 |---|---|---|
-| dense network | 92.5% | 87.0% |
+| dense network | 92.5% | 86.9% |
 | logistic regression | 88.1% | 88.4% |
 
 The network lost more than 5 points once the leakage was removed, and now it does not beat the
@@ -44,7 +44,8 @@ logistic regression baseline. On a small tabular dataset like this one a simple 
 hard to beat. Accuracy is also not the best metric for a medical screening problem, where missing a
 positive costs more than a false alarm: recall and precision would be the next thing to look at.
 
-The outputs of the training cells are not saved in the notebook: run it to see the training curves.
+The notebook is saved with the outputs of a full run (on GPU, so the numbers can change slightly
+from run to run), including the training curves of every seed.
 
 ## Running it
 
